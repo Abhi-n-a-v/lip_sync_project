@@ -1,0 +1,30 @@
+# Virtual Environments
+venv/
+env/
+.env
+data/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Checkpoints and Models
+checkpoints/
+models/
+*.pth
+*.pt
+*.task
+
+# Output and Debug Data
+output/
+debug_*.png
+debug_*.txt
+error_log.txt
+temp.wav
+*.mp4
+
+# OS generated files
+.DS_Store
+Thumbs.db
